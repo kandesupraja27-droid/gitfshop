@@ -34,7 +34,7 @@ let cart = JSON.parse(
     localStorage.getItem("giftifyCart")
 ) || [];
 
-const ORDER_API = "http://localhost:5000/api/orders";
+const ORDER_API = "https://gitfshop.onrender.com/api/orders";
 
 
 // =====================================

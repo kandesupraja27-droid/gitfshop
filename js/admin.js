@@ -11,8 +11,8 @@ if (
 
 // Giftify Admin Dashboard
 
-const API_URL = "http://localhost:5000/api/products";
-const ORDER_API = "http://localhost:5000/api/orders";
+const API_URL = "https://gitfshop.onrender.com/api/products";
+const ORDER_API = "https://gitfshop.onrender.com/api/orders";
 
 // Admin authentication headers
 function getAdminHeaders() {

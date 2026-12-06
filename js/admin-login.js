@@ -1,5 +1,5 @@
 
-const API_URL = "http://localhost:5000/api/auth/admin-login";
+const API_URL = "https://gitfshop.onrender.com/api/auth/admin-login";
 
 document.getElementById("admin-login-form").addEventListener(
     "submit",
