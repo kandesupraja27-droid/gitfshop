@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giftify | Gifts Made Special</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">Gift<span>ify.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#products">Our Gifts</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li id="login-link">
+    <a href="login.html">Login</a>
+</li>
+
+<li id="user-name" style="display: none;"></li>
+
+<li id="logout-link" style="display: none;">
+    <a href="#" onclick="logout()">Logout</a>
+</li>
+            </ul>
+
+            <a href="cart.html" class="cart-link">
+                🛍️ Cart <span id="cart-count">0</span>
+            </a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="small-heading">MAKE EVERY MOMENT SPECIAL</p>
+
+            <h1>Gifts That Speak<br>
+                From The <span>Heart.</span>
+            </h1>
+
+            <p class="hero-description">
+                Discover beautiful gifts for every celebration.
+                Make your loved ones smile with something special.
+            </p>
+
+            <a href="#products" class="primary-btn">Explore Gifts →</a>
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=900"
+                alt="Beautiful wrapped gifts">
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories section" id="categories">
+        <div class="section-heading">
+            <p class="small-heading">FIND THE PERFECT GIFT</p>
+            <h2>Shop By <span>Celebration</span></h2>
+            <p>Every celebration deserves a beautiful surprise.</p>
+        </div>
+
+        <div class="category-grid">
+
+            <button class="category-card" data-category="Birthday">
+                <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=500"
+                     alt="Birthday gifts">
+                <h3>Birthday</h3>
+            </button>
+
+            <button class="category-card" data-category="Anniversary">
+                <img src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=500"
+                     alt="Anniversary gifts">
+                <h3>Anniversary</h3>
+            </button>
+
+            <button class="category-card" data-category="Wedding">
+                <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=500"
+                     alt="Wedding gifts">
+                <h3>Wedding</h3>
+            </button>
+
+            <button class="category-card" data-category="Festival">
+                <img src="https://images.unsplash.com/photo-1603905179139-ec7e6a34b6d5?w=500"
+                     alt="Festival gifts">
+                <h3>Festivals</h3>
+            </button>
+
+            <button class="category-card" data-category="Valentine">
+                <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=500"
+                     alt="Valentine gifts">
+                <h3>Valentine's Day</h3>
+            </button>
+
+            <button class="category-card" data-category="Personalized">
+                <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=500"
+                     alt="Personalized gifts">
+                <h3>Personalized</h3>
+            </button>
+
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products section" id="products">
+
+        <div class="section-heading">
+            <p class="small-heading">OUR SPECIAL COLLECTION</p>
+            <h2>Beautiful Gifts For <span>You</span></h2>
+            <p>Find something special for someone special.</p>
+        </div>
+
+        <div class="product-controls">
+            <input type="text" id="search-input"
+                   placeholder="Search for gifts...">
+
+            <select id="category-filter">
+                <option value="All">All Categories</option>
+                <option value="Birthday">Birthday</option>
+                <option value="Anniversary">Anniversary</option>
+                <option value="Wedding">Wedding</option>
+                <option value="Festival">Festival</option>
+                <option value="Valentine">Valentine</option>
+                <option value="Personalized">Personalized</option>
+            </select>
+        </div>
+
+        <div class="product-grid" id="product-list">
+
+            <!-- JavaScript displays products here -->
+
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=800"
+                 alt="Gift box">
+        </div>
+
+        <div class="about-content">
+            <p class="small-heading">OUR STORY</p>
+            <h2>Making Every Moment <span>Memorable.</span></h2>
+
+            <p>
+                At Giftify, we believe that every gift tells a story.
+                Our mission is to help you celebrate life's special
+                moments with beautiful and meaningful gifts.
+            </p>
+
+            <a href="#categories" class="primary-btn">Explore Collection →</a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="section-heading">
+            <p class="small-heading">WE WOULD LOVE TO HEAR FROM YOU</p>
+            <h2>Get In <span>Touch</span></h2>
+            <p>Have questions? Contact our Giftify team.</p>
+        </div>
+
+        <a href="mailto:hello@giftify.com" class="primary-btn">
+            Email Us
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2 class="logo">Gift<span>ify.</span></h2>
+        <p>Making every celebration more beautiful. ♥</p>
+        <p>© 2026 Giftify. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+    <script src="js/auth.js"></script>
+
+</body>
+</html>

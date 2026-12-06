@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shopping Cart | Giftify</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">Gift<span>ify.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#categories">Categories</a></li>
+                <li><a href="index.html#products">Our Gifts</a></li>
+            </ul>
+
+            <a href="cart.html" class="cart-link">
+                🛍️ Cart <span id="cart-count">0</span>
+            </a>
+        </nav>
+    </header>
+
+    <!-- Cart Section -->
+    <section class="cart-section">
+
+        <div class="section-heading">
+            <p class="small-heading">YOUR SPECIAL SELECTION</p>
+            <h2>Shopping <span>Cart</span></h2>
+            <p>Your beautiful gifts are waiting for you.</p>
+        </div>
+
+        <div class="cart-layout">
+
+            <!-- Cart Products -->
+            <div class="cart-items" id="cart-items">
+                <!-- JavaScript displays cart items here -->
+            </div>
+
+            <!-- Order Summary -->
+            <div class="cart-summary">
+
+                <h2>Order Summary</h2>
+
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="subtotal">₹0</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Delivery</span>
+                    <span id="delivery">₹0</span>
+                </div>
+
+                <hr>
+
+                <div class="summary-row total-row">
+                    <strong>Total</strong>
+                    <strong id="total">₹0</strong>
+                </div>
+
+                <a href="checkout.html" class="primary-btn checkout-btn">
+                      Proceed to Checkout →
+                </a>
+
+                <a href="index.html#products" class="continue-shopping">
+                    ← Continue Shopping
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2 class="logo">Gift<span>ify.</span></h2>
+        <p>Making every celebration more beautiful. ♥</p>
+        <p>© 2026 Giftify. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/cart.js"></script>
+
+</body>
+</html>

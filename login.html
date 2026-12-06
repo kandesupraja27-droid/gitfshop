@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | Giftify</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="auth-page">
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">Gift<span>ify.</span></a>
+            <a href="index.html" class="cart-link">← Back to Home</a>
+        </nav>
+    </header>
+
+    <section class="auth-section">
+
+        <div class="auth-image">
+            <img
+                src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=900"
+                alt="Beautiful gift collection">
+
+            <div class="auth-image-text">
+                <h2>Make Every Moment Special</h2>
+                <p>Discover gifts that create beautiful memories.</p>
+            </div>
+        </div>
+
+        <div class="auth-form-container">
+
+            <div class="auth-form" id="register-form">
+
+                <p class="small-heading">WELCOME TO GIFTIFY</p>
+
+                <h1>Create Account</h1>
+
+                <p class="auth-description">
+                    Join us and discover wonderful gifts.
+                </p>
+
+                <form id="registration">
+
+                    <label>Full Name</label>
+                    <input type="text" id="reg-name"
+                           placeholder="Enter your name" required>
+
+                    <label>Email Address</label>
+                    <input type="email" id="reg-email"
+                           placeholder="Enter your email" required>
+
+                    <label>Password</label>
+                    <input type="password" id="reg-password"
+                           placeholder="Create a password"
+                           minlength="6" required>
+
+                    <button type="submit" class="primary-btn auth-btn">
+                        Create Account
+                    </button>
+
+                </form>
+
+                <p class="auth-switch">
+                    Already have an account?
+                    <button type="button" onclick="showLogin()">
+                        Login
+                    </button>
+                </p>
+
+            </div>
+
+            <div class="auth-form hidden" id="login-form">
+
+                <p class="small-heading">WELCOME BACK</p>
+
+                <h1>Login</h1>
+
+                <p class="auth-description">
+                    Login to continue your shopping journey.
+                </p>
+
+                <form id="login">
+
+                    <label>Email Address</label>
+                    <input type="email" id="login-email"
+                           placeholder="Enter your email" required>
+
+                    <label>Password</label>
+                    <input type="password" id="login-password"
+                           placeholder="Enter your password" required>
+
+                    <button type="submit" class="primary-btn auth-btn">
+                        Login
+                    </button>
+
+                </form>
+
+                <p class="auth-switch">
+                    Don't have an account?
+                    <button type="button" onclick="showRegister()">
+                        Register
+                    </button>
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <h2 class="logo">Gift<span>ify.</span></h2>
+        <p>Making every celebration more beautiful. ♥</p>
+        <p>© 2026 Giftify. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/auth.js"></script>
+
+</body>
+</html>

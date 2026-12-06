@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giftify Admin Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="admin-body">
+
+    <header class="admin-header">
+        <h2>Giftify<span>.</span> Admin</h2>
+        <div>
+    <a href="index.html">View Website ↗</a>
+
+    <button onclick="adminLogout()" class="admin-logout-btn">
+        Logout
+    </button>
+        </div>
+    </header>
+
+    <main class="admin-container">
+        <h1>Admin Dashboard</h1>
+        <p>Manage your gift shop products and orders.</p>
+
+        <section class="admin-stats">
+            <div class="admin-stat-card">
+                <h3>Total Products</h3>
+                <p id="total-products">0</p>
+            </div>
+
+            <div class="admin-stat-card">
+                <h3>Total Orders</h3>
+                <p id="total-orders">0</p>
+            </div>
+
+            <div class="admin-stat-card">
+                <h3>Total Sales</h3>
+                <p id="total-sales">₹0</p>
+            </div>
+        </section>
+
+        <section class="admin-panel">
+            <h2>Add New Product</h2>
+
+            <form id="product-form" class="admin-form">
+                <input type="text" id="product-name"
+                       placeholder="Product Name" required>
+
+                <input type="number" id="product-price"
+                       placeholder="Product Price (₹)" min="1" required>
+
+                <input type="text" id="product-category"
+                       placeholder="Category (Birthday, Wedding...)" required>
+
+                <input type="url" id="product-image"
+                       placeholder="Product Image URL" required>
+
+                <button type="submit" class="primary-btn">
+                    Add Product
+                </button>
+            </form>
+        </section>
+
+        <section class="admin-panel">
+            <h2>Manage Products</h2>
+            <div class="admin-table-wrapper">
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>Price</th>
+                            <th>Category</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="admin-products"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="admin-panel">
+            <h2>Customer Orders</h2>
+            <div class="admin-table-wrapper">
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>Order ID</th>
+                            <th>Customer</th>
+                            <th>Total</th>
+                            <th>Payment</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="admin-orders"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/admin.js"></script>
+</body>
+</html>
