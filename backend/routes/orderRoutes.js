@@ -2,7 +2,7 @@
 const express = require("express");
 const router = express.Router();
 
-const Order = require("../models/Order");
+const Order = require("../models/order");
 const verifyToken = require("../middleware/authMiddleware");
 const verifyAdmin = require("../middleware/adminMiddleware");
 
